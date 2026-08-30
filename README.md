@@ -97,9 +97,9 @@ You can open the demo locally by opening **sih.html** in your browser.
 |------|------|--------|
 | *K. Vineetha* (Team Leader) | Frontend Developer | satyasaivineethakarri@gmail.com |
 | *M. Sulochana* | Backend Developer | moyillasulochana@gmail.com |
-| *M. Kalyani* | UI/UX & Integration | kalyanmadini@gmail.com |
+| *B. Jyothi* | UI/UX & Integration | srivalli070305@gmail.com |
 | *P. Nagesh* | Database & Testing | pidimnagesh@gmail.com |
-| *B. Jyothi* | Documentation & Presentation | srivalli070305@gmail.com |
+| *M. Kalyani* | Documentation & Presentation | kalyanimadini@gmail.com |
 
 ---
 
@@ -114,11 +114,6 @@ You can open the demo locally by opening **sih.html** in your browser.
 *Clean Connect* aims to empower citizens and authorities to work together for cleaner, smarter cities.  
 It combines simplicity, transparency, and technology to drive civic engagement and ensure sustainable city development.
 
----
-
-## 📸 Screenshots
-
-(Add screenshots of your web app or prototype here)
 
 ---
 
